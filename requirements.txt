@@ -1,0 +1,13 @@
+# offline engine (free)
+rapidocr==3.10.0
+onnxruntime
+numpy
+zxing-cpp==3.1.1
+pillow
+pillow-heif
+pymupdf
+pydantic>=2
+# only for --engine claude
+anthropic>=1.6,<2
+# tests
+pytest
